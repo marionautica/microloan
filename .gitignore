@@ -1,0 +1,6 @@
+target/
+.env
+*.pem
+*.key
+wallet.dat
+.DS_Store
